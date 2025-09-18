@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content %}
+{% csrf_token %}<html lang="fa" dir="rtl"><head>  <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />  <title>ثبت‌نام</title>
+      <style>    body {      font-family: Tahoma, sans-serif;      background-color: #f2f2f2;      margin: 0; padding: 0;    }
+      .container {      max-width: 500px;      margin: 30px auto;      padding: 20px;      background: white;
+      border-radius: 12px;      box-shadow: 0 2px 8px rgba(0,0,0,0.1);    }    h2 {      text-align: center;
+      color: #333;    }    label {      display: block;      margin: 12px 0 6px;      color: #555;      font-weight: bold;    }
+      input, textarea {      width: 100%;      padding: 10px;      border: 1px solid #ccc;      border-radius: 6px;
+      font-size: 14px;      box-sizing: border-box;    }    .button-wrapper {      margin-top: 20px;      display: flex;
+      justify-content: center;    }    button {      max-width: 150px;      width: 100%;      padding: 6px 12px;
+      font-size: 14px;      background-color: #007bff;      border: none;      border-radius: 6px;      color: white;
+      cursor: pointer;      transition: background-color 0.3s ease;    }    button:hover {      background-color: #0056b3;    }
+      .error {      color: red;      font-size: 13px;      margin-top: 4px;    }    @media (max-width: 600px)
+      {      .container {        margin: 10px;        padding: 15px;      }    }  </style></head><body>  <div class="container">
+      <h2>فرم ثبت‌نام</h2>    <form id="signupForm" method="post" novalidate>      {% csrf_token %}
+      <label for="{{ form.full_name.id_for_label }}">نام کامل</label>
+      {{ form.full_name }}      <div class="error" id="fullNameError"></div>      {% if form.full_name.errors %}        <div class="error">{{ form.full_name.errors.0 }}</div>      {% endif %}
+      <label for="{{ form.email.id_for_label }}">ایمیل</label>
+      {{ form.email }}      <div class="error" id="emailError"></div>
+      {% if form.email.errors %}        <div class="error">{{ form.email.errors.0 }}</div>      {% endif %}
+      <label for="{{ form.phone_number.id_for_label }}">شماره موبایل</label>
+      {{ form.phone_number }}      <div class="error" id="phoneError"></div>
+      {% if form.phone_number.errors %}        <div class="error">{{ form.phone_number.errors.0 }}</div>      {% endif %}
+      <label for="{{ form.password.id_for_label }}">رمز عبور</label>
+      {{ form.password }}      <div class="error" id="passwordError"></div>
+      {% if form.password.errors %}        <div class="error">{{ form.password.errors.0 }}</div>
+      {% endif %}
+      <label for="{{ form.addres.id_for_label }}">آدرس (اختیاری)</label>
+      {{ form.addres }}      {% if form.addres.errors %}        <div class="error">{{ form.addres.errors.0 }}</div>
+      {% endif %}
+      <div class="button-wrapper">        <button type="submit">ثبت‌نام</button>
+      </div>    </form>  </div>
+  <script>    document.getElementById('signupForm').addEventListener('submit', function(event) {      let valid = true;
+      document.getElementById('fullNameError').textContent = '';
+            document.getElementById('emailError').textContent = '';
+                  document.getElementById('phoneError').textContent = '';
+                        document.getElementById('passwordError').textContent = '';
+      const fullName = document.getElementById('{{ form.full_name.id_for_label }}').value.trim();
+            if (!fullName) {        document.getElementById('fullNameError').textContent = 'نام الزامی است';
+                    valid = false;      } else if (fullName.length > 100)
+                     {        document.getElementById('fullNameError').textContent = 'نام نباید بیشتر از ۱۰۰ حرف باشد';
+                             valid = false;      }
+      const email = document.getElementById('{{ form.email.id_for_label }}').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                  if (!email) {        document.getElementById('emailError').textContent = 'ایمیل الزامی است';
+                          valid = false;      } else if (!emailRegex.test(email)) {  document.getElementById('emailError').textContent ='فرمت ایمیل معتبر نیست';
+
+
+       valid = false;      } else if (email.length > 255)
+        {        document.getElementById('emailError').textContent = 'ایمیل نباید بیشتر از ۲۵۵ حرف باشد';
+                valid = false;      }
+      const phone = document.getElementById('{{ form.phone_number.id_for_label }}').value.trim();
+            const phoneRegex = /^09\d{9}$/;      if (!phone) {        document.getElementById('phoneError').textContent = 'شماره موبایل الزامی است';
+                    valid = false;      } else if (!phoneRegex.test(phone))
+                     {        document.getElementById('phoneError').textContent = 'شماره موبایل باید ۱۱ رقم و با 09 شروع شود';        valid = false;      }
+      const password = document.getElementById('{{ form.password.id_for_label }}').value.trim();
+            if (!password) {        document.getElementById('passwordError').textContent = 'رمز عبور الزامی است';
+                    valid = false;      }
+      if (!valid) {        event.preventDefault();      }    });  </script></body></html>
+{% endblock %}

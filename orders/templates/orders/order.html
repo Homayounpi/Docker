@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-5 text-center">
+    <div class="card shadow-lg p-4 rounded-3">
+        <h2 class="fw-bold mb-3">قیمت کل سفارش شما</h2>
+        <p class="display-4 text-success fw-bold">
+            {{ order.get_total_price }} تومان
+        </p>
+
+        <!-- فرم کد تخفیف -->
+        <form method="post" action="{% url 'orders:apply_coupon' order.id %}" class="mt-4">
+            {% csrf_token %}
+            {{ form.code }}
+            <button type="submit" class="btn btn-primary mt-3 px-4 rounded-pill">
+                اعمال کد تخفیف
+            </button>
+        </form>
+
+        <!-- دکمه پرداخت -->
+        <a href="{% url 'orders:Order_Pay' order.id %}" class="btn btn-success btn-lg mt-4 px-5 rounded-pill shadow">
+            پرداخت
+        </a>
+    </div>
+</div>
+
+{% endblock %}

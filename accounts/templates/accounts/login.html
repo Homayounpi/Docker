@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<style>    .login-wrapper {        display: flex;        justify-content: center;        padding-top: 5vh;        padding-bottom: 5vh;    }
+    .login-box {        width: 100%;        max-width: 400px;        background: linear-gradient(135deg, #e0f7fa, #ffffff);        border: 1px solid #cfd8dc;        border-radius: 20px;        padding: 2rem;        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);    }
+    .login-title {        font-size: 1.6rem;        font-weight: 700;        color: #00796b;        text-align: center;        margin-bottom: 1.5rem;    }
+    .form-control {        border-radius: 10px;    }
+    .btn-login {        background-color: #00796b;        color: white;        font-weight: bold;        border-radius: 10px;        transition: background-color 0.3s;    }
+    .btn-login:hover {        background-color: #004d40;    }
+    .forgot-link {        text-align: center;        margin-top: 1rem;        font-size: 0.9rem;    }</style>
+<div class="login-wrapper">    <div class="login-box">        <div class="login-title">ورود به حساب کاربری</div>
+        <form method="post" novalidate>            {% csrf_token %}
+            <div class="mb-3">                {{ form.phone_number.label_tag }}                {{ form.phone_number }}                {% if form.phone_number.errors %}                    <div class="text-danger small">{{ form.phone_number.errors.0 }}</div>                {% endif %}            </div>
+            <div class="mb-3">                {{ form.password.label_tag }}                {{ form.password }}                {% if form.password.errors %}                    <div class="text-danger small">{{ form.password.errors.0 }}</div>                {% endif %}            </div>
+            <button type="submit" class="btn btn-login w-100">ورود</button>
+            <div class="forgot-link">                <a href="{% url 'accounts:Password_forget' %}">رمز عبور را فراموش کرده‌اید؟</a>            </div>        </form>    </div></div>
+
+
+
+{% endblock%}

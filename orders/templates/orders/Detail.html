@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+{% csrf_token %}
+<div class="container text-center mt-5">
+    <h1 class="fw-bold mb-3">{{ product.name }}</h1>
+
+    <div id="productCarousel" class="carousel slide mt-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            {% for img in product.images.all %}
+            <div class="carousel-item {% if forloop.first %}active{% endif %}">
+                <img src="{{ img.image.url }}" class="d-block mx-auto img-fluid rounded shadow" style="max-height:400px;" alt="{{ product.name }}">
+            </div>
+            {% endfor %}
+        </div>
+
+        <!-- کنترل‌ها -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- قیمت -->
+    <h3 class="text-danger fw-bold mt-4">قیمت: {{ product.price }} تومان</h3>
+
+    <!-- توضیحات -->
+    <p class="lead mt-3" style="line-height: 2; font-size: 1.2rem;">
+        {{ product.description }}
+    </p>
+</div>
+
+<style>
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 50%;
+    padding: 20px;
+}
+</style>
+<div class="text-center mt-3">
+    <a href="{% url 'orders:cart_add' product.id %}" class="btn btn-lg btn-success px-5 rounded-pill shadow">
+        🛒 اضافه کردن به سبد خرید
+    </a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+{% endblock %}
+
+
+
+
+
+
+
+

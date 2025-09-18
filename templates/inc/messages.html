@@ -1,0 +1,13 @@
+{% if messages %}
+<div style="display: flex; justify-content: center; direction: rtl; margin-top: 25px;">
+    <div style="width: 100%; max-width: 700px;">      {% for message in messages %}
+        <div style="            background-color: {% if 'success' in message.tags %}#d4edda
+        {% elif 'error' in message.tags %}#f8d7da      {% elif 'warning' in message.tags %}#fff3cd
+       {% elif 'info' in message.tags %}#d1ecf1         {% else %}#e2e3e5{% endif %};
+        color: #212529;    border: 1px solid    {% if 'success' in message.tags %}#c3e6cb
+           % elif 'error' in message.tags %}#f5c6cb   {% elif 'warning' in message.tags %}#ffeeba
+              {% elif 'info' in message.tags %}#bee5eb        {% else %}#d6d8db{% endif %};
+            padding: 18px 24px;     border-radius: 12px;    margin-bottom: 20px;    text-align: center;
+                font-family: 'Vazir', 'Tahoma', sans-serif;    font-size: 18px;     line-height: 1.8;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.1);        ">   {{ message }}     </div>
+        {% endfor %}    </div>  </div>{% endif %}

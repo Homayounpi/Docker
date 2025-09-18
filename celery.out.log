@@ -1,0 +1,279 @@
+ 
+ -------------- celery@179bf1384ad0 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-11 12:57:41
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x7f460f138770
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-11 12:57:41
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@e60bce15c2ae v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-11 16:31:08
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x73a2f1234e00
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-11 16:31:08
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@fca8c92edcf2 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-11 16:39:23
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x7dbac6e881d0
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-11 16:39:23
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@9f85a01a45c8 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-11 16:56:07
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x78558ae91280
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-11 16:56:07
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@7bac26caaf0e v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-11 17:14:01
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x7352a14d11c0
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-11 17:14:01
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@82c8cb7c2ca5 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-18 11:21:31
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x7a78238a55e0
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-18 11:21:31
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@d1e2892509b6 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-18 11:22:42
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x78bf52b20e00
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-18 11:22:42
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@d39740dd1594 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-18 11:31:57
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x771a185f4770
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-18 11:31:57
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
+ 
+ -------------- celery@4ac70e510623 v5.5.3 (immunity)
+--- ***** ----- 
+-- ******* ---- Linux-6.8.0-41-generic-x86_64-with-glibc2.41 2025-09-18 12:07:10
+- *** --- * --- 
+- ** ---------- [config]
+- ** ---------- .> app:         adidas:0x71f6439e57c0
+- ** ---------- .> transport:   amqp://guest:**@rabbitmq:5672//
+- ** ---------- .> results:     rpc://
+- *** --- * --- .> concurrency: 8 (prefork)
+-- ******* ---- .> task events: OFF (enable -E to monitor tasks in this worker)
+--- ***** ----- 
+ -------------- [queues]
+                .> celery           exchange=celery(direct) key=celery
+                
+
+[tasks]
+  . accounts.tasks.remove_expired_otp_codes
+
+celery beat v5.5.3 (immunity) is starting.
+__    -    ... __   -        _
+LocalTime -> 2025-09-18 12:07:10
+Configuration ->
+    . broker -> amqp://guest:**@rabbitmq:5672//
+    . loader -> celery.loaders.app.AppLoader
+    . scheduler -> celery.beat.PersistentScheduler
+    . db -> celerybeat-schedule
+    . logfile -> [stderr]@%INFO
+    . maxinterval -> 5.00 minutes (300s)
+
+worker: Warm shutdown (MainProcess)
