@@ -1,19 +1,12 @@
-# =======================
-# Python & Django Project
-# =======================
-
-# Virtual environments
+# Python & Django
 venv/
 env/
 .venv/
-
-# Python cache & compiled files
 __pycache__/
 *.py[cod]
 *$py.class
-Python-3.12.0
 
-# Django stuff
+# Django
 db.sqlite3
 media/
 staticfiles/
@@ -22,16 +15,21 @@ staticfiles/
 .env
 *.env
 
-# IDE and editor files
+# Logs & runtime files
+*.log
+*.pid
+celerybeat-schedule
+celerybeat-schedule.*
+
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
-# Docker files generated at runtime
-*.pid
-
+# Docker
+docker-compose.override.yml
