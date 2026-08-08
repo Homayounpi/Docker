@@ -202,7 +202,7 @@ AUTH_USER_MODEL = 'accounts.User'
 
 DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
 AWS_ACCESS_KEY_ID = '7233c102-a5af-4642-bb38-fb56b17669e4' # Access Key
-AWS_SECRET_ACCESS_KEY = 'd48290527ce662bade5a3b6ae4d3c1a0880e95d167bfafd2986c3be27f936520' #Secret Key
+AWS_SECRET_ACCESS_KEY = 'd48290527ce662bade5a3b6ae4d3c1a0880e95d167bfafd2986c3be27f9365201380' #Secret Key
 AWS_S3_ENDPOINT_URL = 'https://s3.ir-thr-at1.arvanstorage.ir'
 AWS_STORAGE_BUCKET_NAME = 'django-addidas'
 AWS_SERVICE_NAME = 's3'
